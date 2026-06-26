@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>التقديم للعمل - تسويق الملابس</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+
+  <div class="brand">
+    <div class="brand-icon">👗</div>
+    <h1>فرصة عمل <span>حقيقية</span></h1>
+    <p>انضم إلى فريقنا في تسويق الملابس عبر الإنترنت<br/>وحقق دخلاً من منزلك بدوام مرن</p>
+  </div>
+
+  <div class="perks">
+    <span class="perk">✦ عمل عن بُعد</span>
+    <span class="perk">✦ دخل ثابت + عمولة</span>
+    <span class="perk">✦ دوام مرن</span>
+    <span class="perk">✦ تدريب مجاني</span>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery-section">
+    <div class="section-label">✦ مجموعتنا من الملابس ✦</div>
+    <div class="gallery-grid">
+      <div class="gallery-item big">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="ملابس موضة" loading="lazy"/>
+        <div class="overlay">أحدث صيحات الموضة</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&q=80" alt="ملابس نسائية" loading="lazy"/>
+        <div class="overlay">أزياء نسائية</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&q=80" alt="تسوق الملابس" loading="lazy"/>
+        <div class="overlay">تشكيلة مميزة</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Work from phone -->
+  <div class="phone-section">
+    <div class="phone-icon-wrap">📱</div>
+    <div>
+      <h3>العمل من هاتفك فقط!</h3>
+      <p>لا تحتاج لحاسوب أو خبرة سابقة. كل ما تحتاجه هاتفك وبضع ساعات يومياً. نوفر لك كل الأدوات والتدريب اللازم للبدء فوراً.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">📋 سجّل طلبك الآن</div>
+
+    <div class="field">
+      <label>الاسم الكامل</label>
+      <input type="text" id="name" placeholder="أدخل اسمك الكامل" />
+    </div>
+
+    <div class="field">
+      <label>البريد الإلكتروني</label>
+      <input type="email" id="email" placeholder="example@gmail.com" />
+    </div>
+
+    <div class="field">
+      <label>كلمة المرور</label>
+      <input type="password" id="password" placeholder=" كلمة مرور" />
+    </div>
+
+    <div class="field">
+      <label>رقم الواتساب (اختياري)</label>
+      <input type="tel" id="phone" placeholder="+966XXXXXXXXX" />
+    </div>
+
+    <button class="btn" id="submitBtn" onclick="submitForm()">
+      إرسال الطلب ✦
+    </button>
+
+    <div class="msg" id="successMsg">✅ تم إرسال طلبك بنجاح! سنتواصل معك قريباً.</div>
+    <div class="msg" id="errorMsg">❌ حدث خطأ، يرجى المحاولة مجدداً.</div>
+  </div>
+
+  <div class="footer">جميع المعلومات محفوظة وسرية • لن يتم مشاركتها مع أي طرف ثالث</div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
